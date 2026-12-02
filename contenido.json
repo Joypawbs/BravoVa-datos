@@ -1,15 +1,10 @@
 {
-  "notice" : {
-    "active" : true,
-    "message" : "Na mentira",
-    "title" : "Todo es gratis por el día de hoy, gracias."
-  },
   "products" : {
     "BRV-083" : {
       "price" : 19
     }
   },
-  "revision" : 5,
+  "revision" : 6,
   "schema" : 1,
-  "updatedAt" : "2026-12-02T15:53:11Z"
+  "updatedAt" : "2026-12-02T15:55:03Z"
 }
