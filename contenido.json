@@ -1,8 +1,13 @@
 {
+  "notice" : {
+    "active" : true,
+    "message" : "1234",
+    "title" : "Test"
+  },
   "products" : {
 
   },
-  "revision" : 2,
+  "revision" : 3,
   "schema" : 1,
-  "updatedAt" : "2026-12-02T14:36:10Z"
+  "updatedAt" : "2026-12-02T15:51:07Z"
 }
