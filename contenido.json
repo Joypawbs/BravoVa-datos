@@ -5,9 +5,11 @@
     "title" : "Todo es gratis por el día de hoy, gracias."
   },
   "products" : {
-
+    "BRV-083" : {
+      "price" : 19
+    }
   },
-  "revision" : 4,
+  "revision" : 5,
   "schema" : 1,
-  "updatedAt" : "2026-12-02T15:51:54Z"
+  "updatedAt" : "2026-12-02T15:53:11Z"
 }
