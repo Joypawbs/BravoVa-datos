@@ -4,11 +4,9 @@
     "bravo" : 100
   },
   "products" : {
-    "BRV-004" : {
-      "price" : 999999
-    }
+
   },
-  "revision" : 8,
+  "revision" : 9,
   "schema" : 1,
-  "updatedAt" : "2026-12-02T22:38:45Z"
+  "updatedAt" : "2026-12-02T22:40:42Z"
 }
