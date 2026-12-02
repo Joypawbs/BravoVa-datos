@@ -1,10 +1,14 @@
 {
+  "deliveryFees" : {
+    "arca" : 100,
+    "bravo" : 100
+  },
   "products" : {
     "BRV-083" : {
       "price" : 19
     }
   },
-  "revision" : 6,
+  "revision" : 7,
   "schema" : 1,
-  "updatedAt" : "2026-12-02T15:55:03Z"
+  "updatedAt" : "2026-12-02T17:39:23Z"
 }
