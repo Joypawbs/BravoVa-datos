@@ -1,13 +1,13 @@
 {
   "notice" : {
     "active" : true,
-    "message" : "1234",
-    "title" : "Test"
+    "message" : "Na mentira",
+    "title" : "Todo es gratis por el día de hoy, gracias."
   },
   "products" : {
 
   },
-  "revision" : 3,
+  "revision" : 4,
   "schema" : 1,
-  "updatedAt" : "2026-12-02T15:51:07Z"
+  "updatedAt" : "2026-12-02T15:51:54Z"
 }
